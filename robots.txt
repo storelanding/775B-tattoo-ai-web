@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://makeyourtattoo.vercle.app/sitemap.xml
+Sitemap: https://make-yourtattoo-ai.vercle.app/sitemap.xml
