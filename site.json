@@ -1,8 +1,15 @@
 {
-  "appName": "Tattoo AI",
-  "tagline": "",
-  "description": "",
-  "features": [],
+  "appName": "Make your tattoo",
+  "tagline": "Genenrate your beatutifull Tattoo",
+  "description": "Tattoo AI: Your Go-To App for Creating Unique Tattoos Effortlessly! Whether you’re a tattoo enthusiast, a first-timer considering getting inked, or a tattoo artist looking for inspiration, Tattoo AI has everything you need. Design your next tattoo with AI. Describe what you want, pick a style, and preview it on your body before you book an appointment. From your first tattoo to your next design, explore creative possibilities with Tattoo AI.\n\nHOW IT WORKS\n\n- Describe your tattoo idea in your own words, or start from a style\n- Choose a style: blackwork, fine line, Japanese (irezumi), tribal, lettering, realism and more\n- Generate multiple concepts, refine the one you like, and preview it on your arm, hand, back or leg\n- Export a clean, high-quality stencil to take straight to your tattoo artist\n\n🔥 Key Features:\n\n🤖 AI Tattoo Generator:\nOur AI tattoo generator is at the heart of Tattoo AI. Simply enter your ideas or themes, and our advanced AI will generate unique tattoo designs tailored to your preferences. It’s like having a personal tattoo artist in your pocket!\n\n🎨 Diverse Style Options:\nTattoo AI offers a wide variety of styles, from black & white tattoos and Japanese art to bold gaming characters. Find a design that suits your taste.\n\n📝 Text-Based Tattoos:\nCreate text-based tattoos from meaningful quotes or phrases with customizable fonts and styles. Enter your words, and our AI will create designs that reflect your personality.\n\n👁️ Full-Body Customization:\nDesign tattoos for any part of your body with ease. Our app allows you to visualize tattoos on various body parts, helping you see how the design will look before you commit.\n\n✍️ High-Quality Tattoo Stencils:\nTurn your designs into high-quality tattoo stencils. Perfect for tattoo artists or anyone who wants to bring their digital designs to life.\n\n💾 Save and Share:\nSave your favorite designs and share them with friends or your tattoo artist. Get feedback, make adjustments, and finalize your perfect tattoo.\n\n💖 Why You’ll Love Tattoo AI:\n\n• Get Inspired: Our AI tattoo generator gives you endless tattoo ideas. No more scrolling through generic images – get custom designs that reflect your style and personality.\n\n• Personalized Designs: Every tattoo is unique. Tattoo AI creates personalized tattoo designs based on your inputs, making sure your tattoo is one of a kind.\n\n• Time-Saving: Skip the hours of brainstorming and sketching. Let our AI do the heavy lifting, so you can focus on what matters – choosing and enjoying your new tattoo.\n\n• Easy Visualization: Unsure about placement? Use our app to visualize how different designs look on different body parts. Make confident decisions about your tattoo’s size and location.\n\n• Artistic Freedom: Whether you’re a tattoo artist or a tattoo lover, Tattoo AI provides tools that inspire creativity and allow you to explore endless possibilities.\n\n🛠️ Solve Your Tattoo Dilemmas:\n\nTattoo AI generates tattoo designs that match your ideas and style preferences, from early inspiration to a final concept.\n\n🚀 WHY PEOPLE CHOOSE TATTOO AI\n\n- One app covers many styles (blackwork, fine line, Japanese, tribal, geometric, realism and lettering) instead of a single look\n- Built for tattoos specifically, not a general image generator\n- Explore tattoo ideas, customize designs, and preview them before getting inked\n- Fast, private, and made to hand straight to your artist\n\nSubscriptions\nThe App offers optional auto-renewable subscriptions for access to premium features. Available plans, pricing, billing frequency, and renewal terms are displayed before purchase. Some features may require a subscription.\nYou can manage or cancel your subscription through the account settings of the store where you subscribed.\n\nhttps://tattoo.ai/terms\nhttps://tattoo.ai/privacy",
+  "features": [
+    "AI tattoo generation and styles",
+    "Tattoo placement preview",
+    "Name and lettering",
+    "Full sleeve preview",
+    "Stencil export",
+    "Save and share"
+  ],
   "languages": [
     "en"
   ],
@@ -10,7 +17,16 @@
   "companyAddress": "",
   "contactEmail": "jaanmengalj@gmail.com",
   "dataCollected": "",
-  "thirdParties": [],
+  "thirdParties": [
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring",
+    "Firebase Analytics",
+    "Google Analytics",
+    "Adjust",
+    "Meta Audience Network",
+    "AppLovin MAX",
+    "Google AdMob"
+  ],
   "noThirdParties": false,
   "childrenDirected": false,
   "hasSubscription": false,
@@ -22,14 +38,43 @@
   "packageName": null,
   "store": "Google Play",
   "platform": "android",
-  "siteUrl": null,
-  "hosting": null,
+  "siteUrl": "https://makeyourtattoo.vercle.app",
+  "hosting": "vercel",
   "images": [
     {
-      "file": "assets/img/tattoo-study.webp",
-      "source": "https://www.pexels.com/photo/arms-with-tattoo-8187555/",
-      "author": "Daria Liudnaya",
-      "license": "Pexels License"
+      "file": "assets/img/app-icon.webp",
+      "source": "PM attachment",
+      "attachment": "71833378-app-icon.png"
+    },
+    {
+      "file": "assets/img/create.webp",
+      "source": "PM attachment",
+      "attachment": "dcec4f24-screenshot-01.jpg",
+      "feature": "AI tattoo generation and styles"
+    },
+    {
+      "file": "assets/img/try-on.webp",
+      "source": "PM attachment",
+      "attachment": "193f93f7-screenshot-02.jpg",
+      "feature": "Tattoo placement preview"
+    },
+    {
+      "file": "assets/img/lettering.webp",
+      "source": "PM attachment",
+      "attachment": "8f1fab50-screenshot-03.jpg",
+      "feature": "Name and lettering"
+    },
+    {
+      "file": "assets/img/sleeve.webp",
+      "source": "PM attachment",
+      "attachment": "eec7f030-screenshot-04.jpg",
+      "feature": "Full sleeve preview"
+    },
+    {
+      "file": "assets/img/dragon-detail.webp",
+      "source": "PM attachment",
+      "attachment": "a6cdb757-screenshot-05.jpg",
+      "feature": "AI tattoo generation and styles"
     }
   ]
 }
