@@ -1,0 +1,35 @@
+{
+  "appName": "Tattoo AI",
+  "tagline": "",
+  "description": "",
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "companyName": "VIPRO AI",
+  "companyAddress": "",
+  "contactEmail": "jaanmengalj@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": null,
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {
+      "file": "assets/img/tattoo-study.webp",
+      "source": "https://www.pexels.com/photo/arms-with-tattoo-8187555/",
+      "author": "Daria Liudnaya",
+      "license": "Pexels License"
+    }
+  ]
+}
