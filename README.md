@@ -1,4 +1,4 @@
-# Tattoo AI website
+# Make your tattoo website
 
 Site tĩnh bằng HTML và CSS. Mở `index.html` để xem tại máy. Thông tin ứng dụng và nguồn ảnh nằm trong `site.json`.
 
